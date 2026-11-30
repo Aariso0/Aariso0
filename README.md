@@ -64,8 +64,8 @@ I'm a developer who likes understanding how things work — then building someth
 
 <!-- RECENT_REPOS_START -->
 
-- **[Buddy](https://github.com/Aariso0/Buddy)** — Buddy is a local-first meeting and lecture recorder. It captures system audio and mic as separate tracks, plus slides or screen video, th... · `Rust` · pushed 23 Nov 2026, 11:26 AM IST
-- **[Project-Artinarey](https://github.com/Aariso0/Project-Artinarey)** — Artinarey is a local app for running several AI coding agents in parallel on one git project. Each agent gets its own worktree, branch, m... · pushed 23 Nov 2026, 07:25 AM IST
+- **[Project-Artinarey](https://github.com/Aariso0/Project-Artinarey)** — Artinarey is a local app for running several AI coding agents in parallel on one git project. Each agent gets its own worktree, branch, m... · `TypeScript` · pushed 30 Nov 2026, 06:09 PM IST
+- **[Buddy](https://github.com/Aariso0/Buddy)** — Buddy is a local-first meeting and lecture recorder. It captures system audio and mic as separate tracks, plus slides or screen video, th... · `Rust` · pushed 30 Nov 2026, 09:54 AM IST
 - **[helper](https://github.com/Aariso0/helper)** — Offline-first Android app for teachers (Kotlin, Jetpack Compose, Room). Tap-to-mark attendance, student feedback, homework sharing, paren... · `Kotlin` · pushed 19 Nov 2026, 10:17 PM IST
 - **[BuyPal](https://github.com/Aariso0/BuyPal)** — BuyPal is an AI-powered autonomous shopping agent that uses live browser automation to discover products, compare prices, navigate mercha... · `Python` · pushed 19 Nov 2026, 08:23 PM IST
 - **[reviewer](https://github.com/Aariso0/reviewer)** — reviewer sets up an AI pull-request reviewer on GitHub Actions from any git repository. A stdlib-only Python CLI writes the runner, promp... · `Python` · pushed 19 Nov 2026, 06:35 AM IST
