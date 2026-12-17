@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aaditya Soni — Student Developer Portfolio</title>
+<meta name="description" content="Aaditya Soni is a B.Tech Information Technology student and software developer building applications, developer tools, and AI-assisted workflows.">
+<meta name="theme-color" content="#f7fafc">
+<meta property="og:title" content="Aaditya Soni — Software Developer Portfolio">
+<meta property="og:description" content="Projects and technical expertise across application development, systems, automation, and AI/ML engineering.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aariso0.github.io/Aariso0/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111827'/%3E%3Ctext x='16' y='21' font-size='14' font-family='Arial' font-weight='700' text-anchor='middle' fill='%2300CFE8'%3EAS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="blob blob-cyan"></div>
+  <div class="blob blob-orange"></div>
+  <div class="blob blob-soft"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<header class="site-header">
+  <a class="wordmark" href="#intro" aria-label="Aaditya Soni home">
+    <span class="wordmark-name">aaditya</span><span class="wordmark-dot">.</span><span class="wordmark-accent">soni</span>
+  </a>
+  <nav class="tabs" aria-label="Primary">
+    <a class="tab" href="#intro" data-tab="intro"><span class="tab-dot"></span>intro.tsx</a>
+    <a class="tab" href="#about" data-tab="about"><span class="tab-dot"></span>about.md</a>
+    <a class="tab" href="#skills" data-tab="skills"><span class="tab-dot"></span>skills.json</a>
+    <a class="tab" href="#projects" data-tab="projects"><span class="tab-dot"></span>projects/</a>
+    <a class="tab" href="#contact" data-tab="contact"><span class="tab-dot"></span>contact.sh</a>
+  </nav>
+  <div class="header-actions">
+    <a class="status-pill" href="assets/resume.pdf" download="Aaditya-Soni-Resume.pdf">
+      <span class="status-led"></span>
+      <span>download resume</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <a href="#intro" class="mobile-link">intro.tsx</a>
+  <a href="#about" class="mobile-link">about.md</a>
+  <a href="#skills" class="mobile-link">skills.json</a>
+  <a href="#projects" class="mobile-link">projects/</a>
+  <a href="#contact" class="mobile-link">contact.sh</a>
+  <a href="assets/resume.pdf" download="Aaditya-Soni-Resume.pdf" class="mobile-link mobile-link-accent">download resume</a>
+</div>
+
+<main id="main">
+  <section class="scene scene-hero" id="intro" data-scene="intro">
+    <div class="scene-inner">
+      <div class="hero-left">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">B.Tech Information Technology · SGSITS</span></p>
+        <h1 class="hero-title">
+          <span class="hero-line">I build software</span>
+          <span class="hero-line">that <span class="text-gradient">earns its place.</span></span>
+        </h1>
+        <p class="hero-lead">I’m Aaditya Soni, a software developer and B.Tech IT student building practical products across applications, systems, automation, and AI-assisted workflows.</p>
+        <div class="terminal-line" aria-label="Current focus">
+          <span class="prompt">~/aaditya</span>
+          <span class="prompt-sign">$</span>
+          <span class="typed" id="typedText">building applications, developer tools, and AI-assisted workflows</span>
+          <span class="caret" aria-hidden="true"></span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            <span>View projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="assets/resume.pdf" download="Aaditya-Soni-Resume.pdf">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Download resume</span>
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/Aariso0" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <div class="hero-meta">
+          <span class="meta-item"><span class="meta-key">location</span><span class="meta-val">Indore, India</span></span>
+          <span class="meta-item"><span class="meta-key">focus</span><span class="meta-val">applications, systems, AI/ML engineering</span></span>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="window window-code" id="heroWindow">
+          <div class="window-bar">
+            <div class="window-dots"><span></span><span></span><span></span></div>
+            <div class="window-title">aaditya.profile.ts</div>
+            <div class="window-badge">ready</div>
+          </div>
+          <div class="window-body code-body">
+            <pre class="code"><code><span class="tok-kw">const</span> <span class="tok-name">aaditya</span> <span class="tok-op">=</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">role</span><span class="tok-punc">:</span> <span class="tok-str">"Software developer"</span><span class="tok-punc">,</span>
+  <span class="tok-prop">education</span><span class="tok-punc">:</span> <span class="tok-str">"B.Tech IT, SGSITS"</span><span class="tok-punc">,</span>
+  <span class="tok-prop">builds</span><span class="tok-punc">:</span> <span class="tok-punc">[</span>
+    <span class="tok-str">"desktop and mobile applications"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"developer tools"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"AI-assisted workflows"</span>
+  <span class="tok-punc">],</span>
+  <span class="tok-prop">approach</span><span class="tok-punc">:</span> <span class="tok-str">"practical, evidence-driven engineering"</span>
+<span class="tok-punc">}</span><span class="tok-punc">;</span>
+
+<span class="tok-kw">export default</span> <span class="tok-name">aaditya</span><span class="tok-punc">;</span></code></pre>
+          </div>
+          <div class="window-foot">
+            <span>UTF-8</span>
+            <span>TypeScript</span>
+            <span class="foot-accent">portfolio/profile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+      <span class="scroll-hint-text">scroll to explore</span>
+      <span class="scroll-hint-line"></span>
+    </a>
+  </section>
+  <section class="scene scene-about" id="about" data-scene="about">
+    <div class="scene-inner scene-inner-about">
+      <div class="section-label">
+        <span class="label-index">01</span>
+        <span class="label-name">about.md</span>
+        <span class="label-line"></span>
+      </div>
+      <div class="about-layout">
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">About</span></p>
+          <h2 class="section-title">Practical engineering,<br><span class="text-gradient">grounded in real projects.</span></h2>
+          <p class="body-text">I'm a B.Tech Information Technology student at SGSITS and a software developer who enjoys building useful systems end to end. My work spans desktop and mobile applications, developer tooling, automation, and AI-assisted workflows.</p>
+          <p class="body-text muted">I value clear problem-solving, maintainable implementation, and learning by shipping. The projects below show what I have built, while the technical expertise section maps the tools and domains I use to build them.</p>
+          <div class="about-stats">
+            <div class="mini-stat">
+              <span class="mini-stat-value">Pinned</span>
+              <span class="mini-stat-label">GitHub profile selections highlighted</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-value">4</span>
+              <span class="mini-stat-label">core areas: apps, systems, automation, AI/ML</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-value">1</span>
+              <span class="mini-stat-label">self-hosted Linux environment maintained</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-side">
+          <div class="window window-note">
+            <div class="window-bar">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <div class="window-title">README.md</div>
+              <div class="window-badge badge-orange">profile</div>
+            </div>
+            <div class="window-body note-body">
+              <div class="note-block">
+                <p class="note-key">education</p>
+                <p class="note-val">B.Tech, Information Technology</p>
+                <p class="note-sub">Shri G. S. Institute of Technology and Science (SGSITS)</p>
+              </div>
+              <div class="note-divider"></div>
+              <div class="note-block">
+                <p class="note-key">areas of work</p>
+                <ul class="note-list">
+                  <li><span class="bullet"></span>Application development for desktop, Android, and web</li>
+                  <li><span class="bullet"></span>Developer tools and local-first software</li>
+                  <li><span class="bullet"></span>Automation, self-hosted infrastructure, and Linux workflows</li>
+                  <li><span class="bullet"></span>LLM applications, retrieval, and agent orchestration</li>
+                </ul>
+              </div>
+              <div class="note-divider"></div>
+              <div class="note-block">
+                <p class="note-key">approach</p>
+                <p class="note-val">Build practical software, verify behavior, and keep the implementation understandable.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene scene-skills" id="skills" data-scene="skills">
+    <div class="scene-inner">
+      <div class="section-label">
+        <span class="label-index">02</span>
+        <span class="label-name">expertise.map</span>
+        <span class="label-line"></span>
+      </div>
+      <div class="skills-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">Technical Expertise</span></p>
+          <h2 class="section-title">Engineering domains I <span class="text-gradient">work across.</span></h2>
+        </div>
+        <p class="section-desc">A structured view of the languages, platforms, and AI/ML systems I use in real projects. Explore a domain to see the tools and how they fit together.</p>
+      </div>
+
+      <div class="workspace expertise-workspace">
+        <div class="workspace-sidebar">
+          <p class="sidebar-label">domains</p>
+          <button class="file-item is-active" data-skill="languages">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 9 5 12l3 3M16 9l3 3-3 3M13 7l-2 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Programming Languages</span>
+          </button>
+          <button class="file-item" data-skill="appdev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 20h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span>Application Development</span>
+          </button>
+          <button class="file-item" data-skill="ml">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v4M12 17v4M4.2 7.5l3.5 2M16.3 14.5l3.5 2M4.2 16.5l3.5-2M16.3 9.5l3.5-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>AI &amp; Machine Learning</span>
+          </button>
+          <button class="file-item" data-skill="inference">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M17 15l3 2-3 2v-4Z" fill="currentColor"/></svg>
+            <span>Local Model Inference</span>
+          </button>
+          <button class="file-item" data-skill="llmapps">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10v10H7z" stroke="currentColor" stroke-width="1.6"/><path d="M4 10h3M4 14h3M17 10h3M17 14h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <span>LLM Application Engineering</span>
+          </button>
+          <button class="file-item" data-skill="agents">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="12" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="18" r="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 7l8 4M8 17l8-4" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span>AI Agents &amp; Orchestration</span>
+          </button>
+          <button class="file-item" data-skill="systems">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v4H4zM4 14h16v4H4z" stroke="currentColor" stroke-width="1.6"/><path d="M8 8h.01M8 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Systems &amp; Infrastructure</span>
+          </button>
+          <button class="file-item" data-skill="tooling">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 7 17 10l-7 7H7v-3l7-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m13 8 3 3" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>Developer Tooling</span>
+          </button>
+        </div>
+        <div class="workspace-main">
+          <div class="workspace-tabs">
+            <span class="workspace-tab is-active" id="workspaceTabName">Programming Languages</span>
+            <span class="workspace-tab-state" id="workspaceTabState">domain overview</span>
+          </div>
+          <div class="workspace-body expertise-body">
+            <div class="workspace-intro">
+              <p class="workspace-kicker" id="skillKicker">Programming Languages</p>
+              <p class="workspace-desc" id="skillDesc">Languages I use across systems programming, application development, and AI/ML work.</p>
+            </div>
+            <div class="skill-groups" id="skillGroups">
+              <div class="skill-group">
+                <p class="skill-group-title">Core languages</p>
+                <div class="skill-chips">
+                  <span class="chip">Rust</span><span class="chip">TypeScript</span><span class="chip">Kotlin</span><span class="chip">Python</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">JavaScript</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-note">
+              <span class="note-prompt">&gt;</span>
+              <span id="skillNote">I choose languages based on the problem: Rust for systems and performance-sensitive tools, TypeScript for product interfaces, Kotlin for Android, and Python for AI/ML workflows.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="expertise-grid">
+        <article class="expertise-card">
+          <p class="expertise-card-kicker">AI/ML engineering</p>
+          <h3 class="expertise-card-title">From local inference to agent workflows</h3>
+          <p class="expertise-card-desc">I work with model ecosystems, local inference runtimes, retrieval pipelines, and agent orchestration tools to build practical AI-assisted applications.</p>
+          <div class="expertise-mini-tags">
+            <span>RAG</span><span>Embeddings</span><span>Tool calling</span><span>MCP</span><span>Local inference</span><span>Model quantization</span>
+          </div>
+        </article>
+        <article class="expertise-card">
+          <p class="expertise-card-kicker">Application & systems</p>
+          <h3 class="expertise-card-title">Products backed by solid foundations</h3>
+          <p class="expertise-card-desc">I build desktop, Android, and web software with attention to the underlying systems: Linux environments, containerized services, and maintainable developer workflows.</p>
+          <div class="expertise-mini-tags">
+            <span>Tauri</span><span>Jetpack Compose</span><span>Docker and Docker Compose</span><span>Linux</span><span>GitHub Actions</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="scene scene-projects" id="projects" data-scene="projects">
+    <div class="scene-inner">
+      <div class="section-label">
+        <span class="label-index">03</span>
+        <span class="label-name">projects/</span>
+        <span class="label-line"></span>
+      </div>
+      <div class="projects-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">Projects</span></p>
+          <h2 class="section-title">Selected work and <span class="text-gradient">recent activity.</span></h2>
+        </div>
+        <p class="section-desc">Pinned repositories reflect my actual GitHub profile pins. The weekly activity section below is separate and reflects recent public GitHub commit activity.</p>
+      </div>
+
+      <div class="projects-block">
+        <div class="block-head">
+          <div>
+            <p class="block-kicker">Selected work</p>
+            <h3 class="block-title">GitHub Pinned Projects</h3>
+            <p class="block-sub">Projects I’ve chosen to highlight on GitHub across application development, systems work, automation, and AI/ML engineering.</p>
+          </div>
+        </div>
+        <div class="project-grid featured-grid" id="pinned-projects">
+<!-- PINNED_PROJECTS_START -->
+      <article class="project-card pinned-card">
+        <div class="project-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <p class="project-file">project-artinarey</p>
+          <span class="project-state state-active">Pinned</span>
+        </div>
+        <div class="project-body">
+          <p class="project-type">GitHub pinned repository</p>
+          <h3 class="project-name">Project-Artinarey</h3>
+          <p class="project-desc">Artinarey is a local app for running several AI coding agents in parallel on one git project. Each agent gets its own worktree, branch, mailbox and...</p>
+          <div class="project-tags">
+            <span>TypeScript</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-meta">Selected project</span>
+            <a class="project-link" href="https://github.com/Aariso0/Project-Artinarey" target="_blank" rel="noopener noreferrer">View repository</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card pinned-card">
+        <div class="project-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <p class="project-file">buddy</p>
+          <span class="project-state state-active">Pinned</span>
+        </div>
+        <div class="project-body">
+          <p class="project-type">GitHub pinned repository</p>
+          <h3 class="project-name">Buddy</h3>
+          <p class="project-desc">Buddy is a local-first meeting and lecture recorder. It captures system audio and mic as separate tracks, plus slides or screen video, then builds...</p>
+          <div class="project-tags">
+            <span>Rust</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-meta">Selected project</span>
+            <a class="project-link" href="https://github.com/Aariso0/Buddy" target="_blank" rel="noopener noreferrer">View repository</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card pinned-card">
+        <div class="project-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <p class="project-file">helper</p>
+          <span class="project-state state-active">Pinned</span>
+        </div>
+        <div class="project-body">
+          <p class="project-type">GitHub pinned repository</p>
+          <h3 class="project-name">helper</h3>
+          <p class="project-desc">Offline-first Android app for teachers (Kotlin, Jetpack Compose, Room). Tap-to-mark attendance, student feedback, homework sharing, parent announce...</p>
+          <div class="project-tags">
+            <span>Kotlin</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-meta">Selected project</span>
+            <a class="project-link" href="https://github.com/Aariso0/helper" target="_blank" rel="noopener noreferrer">View repository</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card pinned-card">
+        <div class="project-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <p class="project-file">buypal</p>
+          <span class="project-state state-active">Pinned</span>
+        </div>
+        <div class="project-body">
+          <p class="project-type">GitHub pinned repository</p>
+          <h3 class="project-name">BuyPal</h3>
+          <p class="project-desc">BuyPal is an AI-powered autonomous shopping agent that uses live browser automation to discover products, compare prices, navigate merchant website...</p>
+          <div class="project-tags">
+            <span>Python</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-meta">Selected project</span>
+            <a class="project-link" href="https://github.com/Aariso0/BuyPal" target="_blank" rel="noopener noreferrer">View repository</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card pinned-card">
+        <div class="project-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <p class="project-file">logic-layer</p>
+          <span class="project-state state-active">Pinned</span>
+        </div>
+        <div class="project-body">
+          <p class="project-type">GitHub pinned repository</p>
+          <h3 class="project-name">logic-layer</h3>
+          <p class="project-desc">No description provided.</p>
+          <div class="project-tags">
+            <span>Python</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-meta">Selected project</span>
+            <a class="project-link" href="https://github.com/Aariso0/logic-layer" target="_blank" rel="noopener noreferrer">View repository</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card pinned-card">
+        <div class="project-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <p class="project-file">screen-gif-player</p>
+          <span class="project-state state-active">Pinned</span>
+        </div>
+        <div class="project-body">
+          <p class="project-type">GitHub pinned repository</p>
+          <h3 class="project-name">Screen-gif-player</h3>
+          <p class="project-desc">No description provided.</p>
+          <div class="project-tags">
+            <span>Python</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-meta">Selected project</span>
+            <a class="project-link" href="https://github.com/Aariso0/Screen-gif-player" target="_blank" rel="noopener noreferrer">View repository</a>
+          </div>
+        </div>
+      </article>
+<!-- PINNED_PROJECTS_END -->
+        </div>
+      </div>
+
+      <div class="weekly-wrap">
+        <div class="weekly-head">
+          <div>
+            <p class="weekly-kicker">Live from GitHub</p>
+            <h3 class="weekly-title">Most Active This Week</h3>
+            <p class="weekly-sub">Public repositories with the most qualifying commit activity during the preceding 7 days. Up to 3 repositories are shown and this section is separate from pinned projects.</p>
+          </div>
+          <span class="live-pill"><span class="live-dot"></span>auto-updated weekly</span>
+        </div>
+        <div class="weekly-grid" id="weekly-projects">
+<!-- WEEKLY_PROJECTS_START -->
+      <a class="weekly-card" href="https://github.com/Aariso0/agentic-harness-automatron" target="_blank" rel="noopener noreferrer">
+        <div class="weekly-top">
+          <p class="project-type">Active this week</p>
+          <p class="weekly-metric">25 commits</p>
+        </div>
+        <h3 class="weekly-name">agentic-harness-automatron</h3>
+        <p class="weekly-desc">Automatron is a secure, permission-aware agentic automation harness that bridges AI agents with the operating system. It provides control...</p>
+        <div class="weekly-foot">
+          <span class="project-meta">Rust</span>
+          <span class="project-link">View on GitHub</span>
+        </div>
+      </a>
+      <a class="weekly-card" href="https://github.com/Aariso0/helper" target="_blank" rel="noopener noreferrer">
+        <div class="weekly-top">
+          <p class="project-type">Active this week</p>
+          <p class="weekly-metric">8 commits</p>
+        </div>
+        <h3 class="weekly-name">helper</h3>
+        <p class="weekly-desc">Offline-first Android app for teachers (Kotlin, Jetpack Compose, Room). Tap-to-mark attendance, student feedback, homework sharing, paren...</p>
+        <div class="weekly-foot">
+          <span class="project-meta">Kotlin</span>
+          <span class="project-link">View on GitHub</span>
+        </div>
+      </a>
+<!-- WEEKLY_PROJECTS_END -->
+        </div>
+      </div>
+
+
+  <section class="scene scene-contact" id="contact" data-scene="contact">
+    <div class="scene-inner">
+      <div class="section-label">
+        <span class="label-index">04</span>
+        <span class="label-name">contact.sh</span>
+        <span class="label-line"></span>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="eyebrow-text">Contact</span></p>
+          <h2 class="section-title">Let’s build something <span class="text-gradient">useful.</span></h2>
+          <p class="body-text">I’m open to internships, collaborations and interesting projects. If you’re building something real, I’d like to hear about it.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:aadityasoni029@gmail.com">Email me</a>
+            <a class="btn btn-secondary" href="assets/resume.pdf" download="Aaditya-Soni-Resume.pdf">Download resume</a>
+          </div>
+          <div class="contact-terminal">
+            <p><span class="prompt-sign">$</span> echo "best way to reach me"</p>
+            <p class="term-out">aadityasoni029@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <div class="window window-links">
+            <div class="window-bar">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <div class="window-title">links.json</div>
+              <div class="window-badge">open</div>
+            </div>
+            <div class="window-body links-body">
+              <button class="link-row" id="copyEmail" data-copy="aadityasoni029@gmail.com" type="button">
+                <span class="link-key">email</span>
+                <span class="link-val">aadityasoni029@gmail.com</span>
+                <span class="link-action">copy</span>
+              </button>
+              <a class="link-row" href="https://github.com/Aariso0" target="_blank" rel="noopener noreferrer">
+                <span class="link-key">github</span>
+                <span class="link-val">github.com/Aariso0</span>
+                <span class="link-action">open</span>
+              </a>
+              <a class="link-row" href="https://www.linkedin.com/in/aaditya-soni-aariso0?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">
+                <span class="link-key">linkedin</span>
+                <span class="link-val">aaditya-soni-aariso0</span>
+                <span class="link-action">open</span>
+              </a>
+              <a class="link-row" href="tel:+917869994781">
+                <span class="link-key">phone</span>
+                <span class="link-val">+91 7869994781</span>
+                <span class="link-action">call</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="window window-activity">
+            <div class="window-bar">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <div class="window-title">github-activity.log</div>
+              <div class="window-badge badge-orange">live feed</div>
+            </div>
+            <div class="window-body activity-body">
+              <picture>
+                <source media="(max-width: 700px)" srcset="assets/activity-graph-mobile.svg">
+                <img src="assets/activity-graph.svg" alt="Aaditya Soni's GitHub contribution activity graph" loading="lazy" class="activity-graph">
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-left">
+    <span class="footer-name">Aaditya Soni</span>
+    <span class="footer-sep">/</span>
+    <span class="footer-note">software developer</span>
+  </div>
+  <div class="footer-right">
+    <a href="https://github.com/Aariso0" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://www.linkedin.com/in/aaditya-soni-aariso0?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="mailto:aadityasoni029@gmail.com">Email</a>
+  </div>
+</footer>
+
+<div class="statusbar" aria-hidden="true">
+  <span class="statusbar-item"><span class="status-led"></span>portfolio</span>
+  <span class="statusbar-item">main</span>
+  <span class="statusbar-item statusbar-right">built with care</span>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

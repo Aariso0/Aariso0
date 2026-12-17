@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "period_start_utc": "2026-12-10T00:00:00Z",
+  "period_end_utc": "2026-12-17T00:00:00Z",
+  "period_start_ist": "10 Dec 2026, 05:30 AM IST",
+  "period_end_ist": "17 Dec 2026, 05:30 AM IST",
+  "generated_at_utc": "2026-12-17T05:05:03Z",
+  "window_days": 7,
+  "minimum_total_commits": 3,
+  "max_repositories": 3,
+  "total_qualifying_commits": 33,
+  "selection_policy": "Repositories with >=1 qualifying commit in the reporting window, ranked by commit count desc then full_name asc; max 3 distinct repositories.",
+  "repositories": [
+    {
+      "repository_id": "R_kgDOUqlh1Q",
+      "full_name": "Aariso0/agentic-harness-automatron",
+      "name": "agentic-harness-automatron",
+      "url": "https://github.com/Aariso0/agentic-harness-automatron",
+      "description": "Automatron is a secure, permission-aware agentic automation harness that bridges AI agents with the operating system. It provides control...",
+      "language": "Rust",
+      "commits": 25
+    },
+    {
+      "repository_id": "R_kgDOVQtydg",
+      "full_name": "Aariso0/helper",
+      "name": "helper",
+      "url": "https://github.com/Aariso0/helper",
+      "description": "Offline-first Android app for teachers (Kotlin, Jetpack Compose, Room). Tap-to-mark attendance, student feedback, homework sharing, paren...",
+      "language": "Kotlin",
+      "commits": 8
+    }
+  ]
+}
