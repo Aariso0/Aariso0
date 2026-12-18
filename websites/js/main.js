@@ -34,16 +34,26 @@
   
   var menuBtn = $('#menuBtn');
   var mobileMenu = $('#mobileMenu');
+  var menuTimer;
   function closeMenu() {
-    if (!mobileMenu || !menuBtn) return;
-    mobileMenu.hidden = true;
+    if (!mobileMenu || !menuBtn || mobileMenu.hidden) return;
+    mobileMenu.classList.remove('is-open');
     menuBtn.setAttribute('aria-expanded', 'false');
+    clearTimeout(menuTimer);
+    var delay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 120;
+    menuTimer = setTimeout(function () { mobileMenu.hidden = true; }, delay);
+  }
+  function openMenu() {
+    if (!mobileMenu || !menuBtn) return;
+    clearTimeout(menuTimer);
+    mobileMenu.hidden = false;
+    menuBtn.setAttribute('aria-expanded', 'true');
+    void mobileMenu.offsetWidth;
+    mobileMenu.classList.add('is-open');
   }
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener('click', function () {
-      var open = mobileMenu.hidden;
-      mobileMenu.hidden = !open;
-      menuBtn.setAttribute('aria-expanded', String(open));
+      if (menuBtn.getAttribute('aria-expanded') === 'true') closeMenu(); else openMenu();
     });
     $$('.mobile-link', mobileMenu).forEach(function (a) {
       a.addEventListener('click', closeMenu);
@@ -214,7 +224,7 @@
     var phraseIndex = 0;
     var charIndex = phrases[0].length;
     var deleting = false;
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 700px)').matches;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 700px), (pointer: coarse)').matches;
     if (!reduce) {
       setTimeout(function tick() {
         var current = phrases[phraseIndex];
@@ -237,6 +247,7 @@
   function initMotion() {
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce) return;
+    if (window.matchMedia('(max-width: 768px), (pointer: coarse)').matches) return;
     if (!window.gsap || !window.ScrollTrigger) return;
     gsap.registerPlugin(ScrollTrigger);
 
