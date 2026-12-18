@@ -197,6 +197,7 @@
         skillGroups.appendChild(wrap);
       });
     }
+    if (window.ScrollTrigger) window.ScrollTrigger.refresh();
   }
   fileItems.forEach(function (btn) {
     btn.addEventListener('click', function () { renderSkill(btn.getAttribute('data-skill')); });
@@ -213,7 +214,7 @@
     var phraseIndex = 0;
     var charIndex = phrases[0].length;
     var deleting = false;
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 700px)').matches;
     if (!reduce) {
       setTimeout(function tick() {
         var current = phrases[phraseIndex];
